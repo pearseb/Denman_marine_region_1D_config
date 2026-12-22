@@ -31,7 +31,7 @@ input:
     - /g/data/vk83/configurations/inputs/access-om3/share/meshes/share/2026.01.21/JRA55do-drof-ESMFmesh.nc
     - /g/data/vk83/configurations/inputs/access-om3/wombat/initial_conditions/share/2026.05.07/wombatlite_ic.nc
     - /g/data/p93/pjb581/experiments/inputs/access-om3/wombatfull_ic.nc
-    #- /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15
+    - /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15
     - /scratch/zn44/pjb581/ERA-5_IAF/
     - ./INPUT
 

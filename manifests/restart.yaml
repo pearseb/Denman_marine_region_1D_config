@@ -1,3 +1,53 @@
 format: yamanifest
 version: 1.0
---- {}
+---
+work/access-om3.cpl.r.2034-01-01-00000.nc:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/access-om3.cpl.r.2034-01-01-00000.nc
+  hashes:
+    binhash: 08a92285f3c22f6ea8c4b4a3a52bfde6
+    md5: 282fcd7f30ce01e530d03e7d0814af19
+work/access-om3.datm.r.2034-01-01-00000.nc:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/access-om3.datm.r.2034-01-01-00000.nc
+  hashes:
+    binhash: 7536201ee6bc27329d90e7c9128467ef
+    md5: b375039f8ddd1a3d91a13a3332757253
+work/access-om3.drof.r.2034-01-01-00000.nc:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/access-om3.drof.r.2034-01-01-00000.nc
+  hashes:
+    binhash: b458161ee252aaecfa141c7fc5e7448c
+    md5: d6ee2b6f10a0b4a1e6b6461985900b2e
+work/access-om3.mom6.r.2034-01-01-00000.coupler_bc.nc:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/access-om3.mom6.r.2034-01-01-00000.coupler_bc.nc
+  hashes:
+    binhash: ce94d35e8fe01789b1ce44cecfe6aa9f
+    md5: cd036d4dcf1c0c088702ee8c8bcc282e
+work/access-om3.mom6.r.2034-01-01-00000.nc:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/access-om3.mom6.r.2034-01-01-00000.nc
+  hashes:
+    binhash: ca495c25bd3be350e958ac1dcad8ea72
+    md5: 0a612bf2c806cedff730d35f2fb06842
+work/restart_metadata.yaml:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/restart_metadata.yaml
+  hashes:
+    binhash: d147642b43cffcecc8dbe50b024eccd6
+    md5: 2be76d604b7ed328b33d4d97ae631466
+work/rpointer.atm:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/rpointer.atm
+  hashes:
+    binhash: f03fb1a2916c6d663041664385fbcbd1
+    md5: 4923d82d2605b0a3aafdd0aa3f6595e9
+work/rpointer.cpl:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/rpointer.cpl
+  hashes:
+    binhash: 4a6bc42a66ffbf5a833717cef25d0ca9
+    md5: b9d0bb50ec9a46d8478b369585600a30
+work/rpointer.ocn:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/rpointer.ocn
+  hashes:
+    binhash: 572ced2cbc7ad145efe14c4902a221ae
+    md5: a3001eb602fb5f0267697511f22af49f
+work/rpointer.rof:
+  fullpath: /scratch/es60/pjb581/access-om3/archive/om3_mom6_1D-Denman/restart008/rpointer.rof
+  hashes:
+    binhash: 87b971db8dc987e73e6c3381ff8928ac
+    md5: 81ab461217b5e59e1f03b969d60343b7
