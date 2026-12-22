@@ -16,6 +16,8 @@ modules:
 queue: normalsr
 ncpus: 2
 walltime: 1:00:00
+jobfs: 10GB
+mem: 100GB
 jobname: Denman
 
 model: access-om3
