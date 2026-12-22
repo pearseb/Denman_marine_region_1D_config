@@ -114,6 +114,7 @@ ALLCOMP_attributes::
      start_type = startup
      tfreeze_option = linear_salt
      wav_coupling_to_cice = .false.
+     additional_restart_dir = RESTART
      restart_pointer_append_date = .false.
 ::
 
@@ -222,12 +223,12 @@ CLOCK_attributes::
      ice_cpl_dt = 99999 #not used
      lnd_cpl_dt = 99999 #not used
      ocn_cpl_dt = 900 #ignored (coupling timestep set by nuopc.runseq) unless stop_option is nsteps
-     restart_n = -999
-     restart_option = none
+     restart_n = 1
+     restart_option = nyears
      restart_ymd = -999
      rof_cpl_dt = 99999 #not used
      start_tod = 0
-     start_ymd = 19000101
+     start_ymd = 20250101
      stop_n = 1
      stop_option = nyears
      stop_tod = 0
@@ -236,7 +237,6 @@ CLOCK_attributes::
      tprof_option = never
      tprof_ymd = -999
      wav_cpl_dt = 99999 #not used
-     write_restart_at_endofrun = .true.
 ::
 
 ATM_attributes::

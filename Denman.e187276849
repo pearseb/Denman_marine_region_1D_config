@@ -1,0 +1,38 @@
+Loading access-om3/2026.11.000
+  Loading requirement: openmpi/4.1.7 access3-share/2026.03.004-4lwyvn5
+    access-cice/CICE6.6.3-2026.11.0-vyg4k3r access-mocsy/2025.07.002-a4hpk6v
+    access-generic-tracers/2026.10.000-isy5g3g access-mom6/2026.11.000-waepi33
+    access-ww3/2026.03.002-hmsubz2 access3/2026.03.004-jv62ykk
+Loading openmpi/5.0.8-g2a54w3
+  ERROR: openmpi/5.0.8-g2a54w3 cannot be loaded due to a conflict.
+    HINT: Might try "module unload openmpi/4.1.7" first.
+Unloading openmpi/4.1.7
+  ERROR: openmpi/4.1.7 cannot be unloaded due to a prereq.
+    HINT: Might try "module unload access3-share/2026.03.004-4lwyvn5
+    access-cice/CICE6.6.3-2026.11.0-vyg4k3r access-mocsy/2025.07.002-a4hpk6v
+    access-generic-tracers/2026.10.000-isy5g3g access-mom6/2026.11.000-waepi33
+    access-ww3/2026.03.002-hmsubz2 access3/2026.03.004-jv62ykk
+    access-om3/2026.11.000" first.
+Currently Loaded Modulefiles:
+ 1) openmpi/4.1.7                                9) access-om3/2026.11.000  
+ 2) access3-share/2026.03.004-4lwyvn5           10) pbs                     
+ 3) access-cice/CICE6.6.3-2026.11.0-vyg4k3r     
+ 4) access-mocsy/2025.07.002-a4hpk6v            
+ 5) access-generic-tracers/2026.10.000-isy5g3g  
+ 6) access-mom6/2026.11.000-waepi33             
+ 7) access-ww3/2026.03.002-hmsubz2              
+ 8) access3/2026.03.004-jv62ykk                 
+
+------------------------------------------------------------------------
+Job 187276849 has exceeded memory allocation on node gadi-cpu-spr-0179.gadi.nci.org.au
+Process "starter-suid", pid 3141883, rss 6905856, vmem 1975054336
+Process "python3.12", pid 3141918, rss 95698944, vmem 1129791488
+Process "squashfuse_ll", pid 3141932, rss 1257472, vmem 252768256
+Process "squashfuse_ll", pid 3141934, rss 7340032, vmem 482308096
+Process "mpirun", pid 3142839, rss 8261632, vmem 233574400
+Process "access-om3-MOM6", pid 3142845, rss 7877865472, vmem 25235496960
+Process "access-om3-MOM6", pid 3142846, rss 574341120, vmem 1537310720
+------------------------------------------------------------------------
+For more information visit https://opus.nci.org.au/x/SwGRAQ
+------------------------------------------------------------------------
+[ERROR] Model exited with error code 137

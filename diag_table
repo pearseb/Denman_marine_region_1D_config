@@ -131,142 +131,397 @@ ACCESS-OM3
 # 3d prognostic BGC fields
 
 "access-om3.mom6.3d.alk.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "alk", "alk", "access-om3.mom6.3d.alk.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "alk", "alk", "access-om3.mom6.3d.alk.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.caco3.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "caco3", "caco3", "access-om3.mom6.3d.caco3.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "caco3", "caco3", "access-om3.mom6.3d.caco3.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.det.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "det", "det", "access-om3.mom6.3d.det.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.sdet.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdet", "sdet", "access-om3.mom6.3d.sdet.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.detfe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "detfe", "detfe", "access-om3.mom6.3d.detfe.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.sdetfe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdetfe", "sdetfe", "access-om3.mom6.3d.sdetfe.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.ldet.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldet", "ldet", "access-om3.mom6.3d.ldet.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.ldetfe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldetfe", "ldetfe", "access-om3.mom6.3d.ldetfe.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.ldetsi.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldetsi", "ldetsi", "access-om3.mom6.3d.ldetsi.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.ldoc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldoc", "ldoc", "access-om3.mom6.3d.ldoc.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.ldon.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldon", "ldon", "access-om3.mom6.3d.ldon.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.odoc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "odoc", "odoc", "access-om3.mom6.3d.odoc.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.odon.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "odon", "odon", "access-om3.mom6.3d.odon.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sdoc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdoc", "sdoc", "access-om3.mom6.3d.sdoc.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sdon.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdon", "sdon", "access-om3.mom6.3d.sdon.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbac.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbac", "lbac", "access-om3.mom6.3d.lbac.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obac.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obac", "obac", "access-om3.mom6.3d.obac.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbac.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbac", "sbac", "access-om3.mom6.3d.sbac.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.aoa.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "aoa", "aoa", "access-om3.mom6.3d.aoa.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.dic.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "dic", "dic", "access-om3.mom6.3d.dic.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "dic", "dic", "access-om3.mom6.3d.dic.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.dicr.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "dicr", "dicr", "access-om3.mom6.3d.dicr.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.dicp.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "dicp", "dicp", "access-om3.mom6.3d.dicp.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.fe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "fe", "fe", "access-om3.mom6.3d.fe.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "fe", "fe", "access-om3.mom6.3d.fe.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.safe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "safe", "safe", "access-om3.mom6.3d.safe.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lafe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lafe", "lafe", "access-om3.mom6.3d.lafe.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.no3.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "no3", "no3", "access-om3.mom6.3d.no3.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "no3", "no3", "access-om3.mom6.3d.no3.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.nh4.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "nh4", "nh4", "access-om3.mom6.3d.nh4.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sil.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sil", "sil", "access-om3.mom6.3d.sil.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.o2.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "o2", "o2", "access-om3.mom6.3d.o2.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "o2", "o2", "access-om3.mom6.3d.o2.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.phy.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phy", "phy", "access-om3.mom6.3d.phy.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "phy", "phy", "access-om3.mom6.3d.phy.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.phyfe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phyfe", "phyfe", "access-om3.mom6.3d.phyfe.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "phyfe", "phyfe", "access-om3.mom6.3d.phyfe.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.pchl.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "pchl", "pchl", "access-om3.mom6.3d.pchl.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "pchl", "pchl", "access-om3.mom6.3d.pchl.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.dia.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "dia", "dia", "access-om3.mom6.3d.dia.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.diafe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "diafe", "diafe", "access-om3.mom6.3d.diafe.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.diasi.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "diasi", "diasi", "access-om3.mom6.3d.diasi.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.dchl.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "dchl", "dchl", "access-om3.mom6.3d.dchl.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.zoo.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "zoo", "zoo", "access-om3.mom6.3d.zoo.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "zoo", "zoo", "access-om3.mom6.3d.zoo.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.mes.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "mes", "mes", "access-om3.mom6.3d.mes.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.zoofe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "zoofe", "zoofe", "access-om3.mom6.3d.zoofe.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "zoofe", "zoofe", "access-om3.mom6.3d.zoofe.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.mesfe.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "mesfe", "mesfe", "access-om3.mom6.3d.mesfe.1day.mean.%4yr", "all", "average", "none", 2
 
 
 # 3d diagnostic BGC fields
 
 "access-om3.mom6.3d.npp3d.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "npp3d", "npp3d", "access-om3.mom6.3d.npp3d.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "npp3d", "npp3d", "access-om3.mom6.3d.npp3d.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.rpp3d.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "rpp3d", "rpp3d", "access-om3.mom6.3d.rpp3d.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.zsp3d.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "zsp3d", "zsp3d", "access-om3.mom6.3d.zsp3d.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "zsp3d", "zsp3d", "access-om3.mom6.3d.zsp3d.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.radbio.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "radbio", "radbio", "access-om3.mom6.3d.radbio.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "radbio", "radbio", "access-om3.mom6.3d.radbio.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.nitrfix.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "nitrfix", "nitrfix", "access-om3.mom6.3d.nitrfix.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.phy_mu.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phy_mu", "phy_mu", "access-om3.mom6.3d.phy_mu.1day.mean.%4yr", "all", "average", "none", 2
-
-"access-om3.mom6.3d.phy_lpar.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phy_lpar", "phy_lpar", "access-om3.mom6.3d.phy_lpar.1day.mean.%4yr", "all", "average", "none", 2
-
-"access-om3.mom6.3d.phy_lnit.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phy_lnit", "phy_lnit", "access-om3.mom6.3d.phy_lnit.1day.mean.%4yr", "all", "average", "none", 2
-
-"access-om3.mom6.3d.phy_lfer.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phy_lfer", "phy_lfer", "access-om3.mom6.3d.phy_lfer.1day.mean.%4yr", "all", "average", "none", 2
-
-"access-om3.mom6.3d.phy_dfeupt.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phy_dfeupt", "phy_dfeupt", "access-om3.mom6.3d.phy_dfeupt.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "phy_mu", "phy_mu", "access-om3.mom6.3d.phy_mu.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.phygrow.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phygrow", "phygrow", "access-om3.mom6.3d.phygrow.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "phygrow", "phygrow", "access-om3.mom6.3d.phygrow.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.phymorl.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phymorl", "phymorl", "access-om3.mom6.3d.phymorl.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.phydoc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "phydoc", "phydoc", "access-om3.mom6.3d.phydoc.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.phymorq.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "phymorq", "phymorq", "access-om3.mom6.3d.phymorq.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.dia_mu.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "dia_mu", "dia_mu", "access-om3.mom6.3d.dia_mu.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.pchl_mu.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "pchl_mu", "pchl_mu", "access-om3.mom6.3d.pchl_mu.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.diagrow.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "diagrow", "diagrow", "access-om3.mom6.3d.diagrow.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.fesources.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "fesources", "fesources", "access-om3.mom6.3d.fesources.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.diadoc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "diadoc", "diadoc", "access-om3.mom6.3d.diadoc.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.fesinks.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "fesinks", "fesinks", "access-om3.mom6.3d.fesinks.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.sdetremi.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdetremi", "sdetremi", "access-om3.mom6.3d.sdetremi.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.htotal.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "htotal", "htotal", "access-om3.mom6.3d.htotal.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.ldetremi.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldetremi", "ldetremi", "access-om3.mom6.3d.ldetremi.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.omega_ara.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "omega_ara", "omega_ara", "access-om3.mom6.3d.omega_ara.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.ldocremi.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldocremi", "ldocremi", "access-om3.mom6.3d.ldocremi.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.omega_cal.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "omega_cal", "omega_cal", "access-om3.mom6.3d.omega_cal.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.odocremi.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "odocremi", "odocremi", "access-om3.mom6.3d.odocremi.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.pic2poc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "pic2poc", "pic2poc", "access-om3.mom6.3d.pic2poc.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.sdocremi.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdocremi", "sdocremi", "access-om3.mom6.3d.sdocremi.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.zooeps.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "zooeps", "zooeps", "access-om3.mom6.3d.zooeps.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.odocprod.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "odocprod", "odocprod", "access-om3.mom6.3d.odocprod.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.zoograzphy.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "zoograzphy", "zoograzphy", "access-om3.mom6.3d.zoograzphy.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.sdocprod.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdocprod", "sdocprod", "access-om3.mom6.3d.sdocprod.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.zoograzdet.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "zoograzdet", "zoograzdet", "access-om3.mom6.3d.zoograzdet.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.odonprod.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "odonprod", "odonprod", "access-om3.mom6.3d.odonprod.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.detremi.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "detremi", "detremi", "access-om3.mom6.3d.detremi.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.sdonprod.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdonprod", "sdonprod", "access-om3.mom6.3d.sdonprod.1day.mean.%4yr", "all", "average", "none", 2
 
-"access-om3.mom6.3d.det_vmove.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "det_vmove", "det_vmove", "access-om3.mom6.3d.det_vmove.1day.mean.%4yr", "all", "average", "none", 2
+"access-om3.mom6.3d.lbacgrow.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbacgrow", "lbacgrow", "access-om3.mom6.3d.lbacgrow.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbac_mu.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbac_mu", "lbac_mu", "access-om3.mom6.3d.lbac_mu.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbacydoc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbacydoc", "lbacydoc", "access-om3.mom6.3d.lbacydoc.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbacresp.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbacresp", "lbacresp", "access-om3.mom6.3d.lbacresp.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbacpco2.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbacpco2", "lbacpco2", "access-om3.mom6.3d.lbacpco2.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbac_anaer.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbac_anaer", "lbac_anaer", "access-om3.mom6.3d.lbac_anaer.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbac_nlim.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbac_nlim", "lbac_nlim", "access-om3.mom6.3d.lbac_nlim.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbac_felim.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbac_felim", "lbac_felim", "access-om3.mom6.3d.lbac_felim.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.lbacdeni.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "lbacdeni", "lbacdeni", "access-om3.mom6.3d.lbacdeni.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obacgrow.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obacgrow", "obacgrow", "access-om3.mom6.3d.obacgrow.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obac_mu.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obac_mu", "obac_mu", "access-om3.mom6.3d.obac_mu.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obacydoc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obacydoc", "obacydoc", "access-om3.mom6.3d.obacydoc.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obacresp.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obacresp", "obacresp", "access-om3.mom6.3d.obacresp.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obacpco2.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obacpco2", "obacpco2", "access-om3.mom6.3d.obacpco2.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obac_anaer.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obac_anaer", "obac_anaer", "access-om3.mom6.3d.obac_anaer.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obac_nlim.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obac_nlim", "obac_nlim", "access-om3.mom6.3d.obac_nlim.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obac_felim.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obac_felim", "obac_felim", "access-om3.mom6.3d.obac_felim.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.obacdeni.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "obacdeni", "obacdeni", "access-om3.mom6.3d.obacdeni.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbacgrow.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbacgrow", "sbacgrow", "access-om3.mom6.3d.sbacgrow.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbac_mu.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbac_mu", "sbac_mu", "access-om3.mom6.3d.sbac_mu.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbacydoc.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbacydoc", "sbacydoc", "access-om3.mom6.3d.sbacydoc.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbacresp.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbacresp", "sbacresp", "access-om3.mom6.3d.sbacresp.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbacpco2.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbacpco2", "sbacpco2", "access-om3.mom6.3d.sbacpco2.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbac_anaer.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbac_anaer", "sbac_anaer", "access-om3.mom6.3d.sbac_anaer.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbac_nlim.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbac_nlim", "sbac_nlim", "access-om3.mom6.3d.sbac_nlim.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbac_felim.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbac_felim", "sbac_felim", "access-om3.mom6.3d.sbac_felim.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sbacdeni.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sbacdeni", "sbacdeni", "access-om3.mom6.3d.sbacdeni.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.aoagrow.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "aoagrow", "aoagrow", "access-om3.mom6.3d.aoagrow.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.aoa_mu.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "aoa_mu", "aoa_mu", "access-om3.mom6.3d.aoa_mu.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.ammox.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ammox", "ammox", "access-om3.mom6.3d.ammox.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.anammox.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "anammox", "anammox", "access-om3.mom6.3d.anammox.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sdet_density.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdet_density", "sdet_density", "access-om3.mom6.3d.sdet_density.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.ldet_density.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldet_density", "ldet_density", "access-om3.mom6.3d.ldet_density.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.sdet_vmove.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdet_vmove", "sdet_vmove", "access-om3.mom6.3d.sdet_vmove.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.3d.ldet_vmove.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldet_vmove", "ldet_vmove", "access-om3.mom6.3d.ldet_vmove.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.3d.caco3_vmove.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "caco3_vmove", "caco3_vmove", "access-om3.mom6.3d.caco3_vmove.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "caco3_vmove", "caco3_vmove", "access-om3.mom6.3d.caco3_vmove.1day.mean.%4yr", "all", "average", "none", 2
 
 
 # 2d diagnostic BGC fields
 
 "access-om3.mom6.2d.pco2.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "pco2", "pco2", "access-om3.mom6.2d.pco2.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "pco2", "pco2", "access-om3.mom6.2d.pco2.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.npp2d.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "npp2d", "npp2d", "access-om3.mom6.2d.npp2d.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.rpp2d.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "rpp2d", "rpp2d", "access-om3.mom6.2d.rpp2d.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.zsp2d.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "zsp2d", "zsp2d", "access-om3.mom6.2d.zsp2d.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.det_sed_remin.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "det_sed_remin", "det_sed_remin", "access-om3.mom6.2d.det_sed_remin.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.det_sed_depst.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "det_sed_depst", "det_sed_depst", "access-om3.mom6.2d.det_sed_depst.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.det_sed_denit.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "det_sed_denit", "det_sed_denit", "access-om3.mom6.2d.det_sed_denit.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.det_sed_bury.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "det_sed_bury", "det_sed_bury", "access-om3.mom6.2d.det_sed_bury.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.fbury.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "fbury", "fbury", "access-om3.mom6.2d.fbury.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.fdenit.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "fdenit", "fdenit", "access-om3.mom6.2d.fdenit.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.detfe_sed_remin.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "detfe_sed_remin", "detfe_sed_remin", "access-om3.mom6.2d.detfe_sed_remin.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.detsi_sed_remin.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "detsi_sed_remin", "detsi_sed_remin", "access-om3.mom6.2d.detsi_sed_remin.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.caco3_sed_remin.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "caco3_sed_remin", "caco3_sed_remin", "access-om3.mom6.2d.caco3_sed_remin.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.2d.o2_stf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "o2_stf", "o2_stf", "access-om3.mom6.2d.o2_stf.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "o2_stf", "o2_stf", "access-om3.mom6.2d.o2_stf.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.2d.dic_stf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "dic_stf", "dic_stf", "access-om3.mom6.2d.dic_stf.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "dic_stf", "dic_stf", "access-om3.mom6.2d.dic_stf.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.2d.dic_csurf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "dic_csurf", "dic_csurf", "access-om3.mom6.2d.dic_csurf.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "dic_csurf", "dic_csurf", "access-om3.mom6.2d.dic_csurf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.fe_stf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "fe_stf", "fe_stf", "access-om3.mom6.2d.fe_stf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.ldoc_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldoc_btf", "ldoc_btf", "access-om3.mom6.2d.ldoc_btf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.alk_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "alk_btf", "alk_btf", "access-om3.mom6.2d.alk_btf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.ldon_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldon_btf", "ldon_btf", "access-om3.mom6.2d.ldon_btf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.no3_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "no3_btf", "no3_btf", "access-om3.mom6.2d.no3_btf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.nh4_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "nh4_btf", "nh4_btf", "access-om3.mom6.2d.nh4_btf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.dic_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "dic_btf", "dic_btf", "access-om3.mom6.2d.dic_btf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.sil_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sil_btf", "sil_btf", "access-om3.mom6.2d.sil_btf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.fe_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "fe_btf", "fe_btf", "access-om3.mom6.2d.fe_btf.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.o2_btf.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "o2_btf", "o2_btf", "access-om3.mom6.2d.o2_btf.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.2d.det_sediment.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "det_sediment", "det_sediment", "access-om3.mom6.2d.det_sediment.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "det_sediment", "det_sediment", "access-om3.mom6.2d.det_sediment.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.2d.detfe_sediment.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "detfe_sediment", "detfe_sediment", "access-om3.mom6.2d.detfe_sediment.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "detfe_sediment", "detfe_sediment", "access-om3.mom6.2d.detfe_sediment.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.detsi_sediment.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "detsi_sediment", "detsi_sediment", "access-om3.mom6.2d.detsi_sediment.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.2d.caco3_sediment.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "caco3_sediment", "caco3_sediment", "access-om3.mom6.2d.caco3_sediment.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "caco3_sediment", "caco3_sediment", "access-om3.mom6.2d.caco3_sediment.1day.mean.%4yr", "all", "average", "none", 2
 
 "access-om3.mom6.2d.zeuphot.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"generic_wombatlite", "zeuphot", "zeuphot", "access-om3.mom6.2d.zeuphot.1day.mean.%4yr", "all", "average", "none", 2
+"generic_wombatfull", "zeuphot", "zeuphot", "access-om3.mom6.2d.zeuphot.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.sdet_radius.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sdet_radius", "sdet_radius", "access-om3.mom6.2d.sdet_radius.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.ldet_radius.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "ldet_radius", "ldet_radius", "access-om3.mom6.2d.ldet_radius.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.sedhtotal.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sedhtotal", "sedhtotal", "access-om3.mom6.2d.sedhtotal.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.sedco3.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sedco3", "sedco3", "access-om3.mom6.2d.sedco3.1day.mean.%4yr", "all", "average", "none", 2
+
+"access-om3.mom6.2d.sedomega_cal.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
+"generic_wombatfull", "sedomega_cal", "sedomega_cal", "access-om3.mom6.2d.sedomega_cal.1day.mean.%4yr", "all", "average", "none", 2

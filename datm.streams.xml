@@ -2,185 +2,249 @@
 <file id="stream" version="2.0">
   <metadata>
     <File_type>DATM xml file provides forcing data</File_type>
-    <date_generated>2026-12-18 08:15:25</date_generated>
-    <history>Created by ds0092 (dougiesquire) on 2026-12-18, using https://github.com/ACCESS-NRI/om3-scripts/blob/38a807b73fe92f08b0d41a08ff4bb6d91da1f2fc/data_stream_xml_generation/generate_xml_datm_jra55.py: /g/data/xp65/public/apps/med_conda_scripts/analysis3-26.11.d/bin/python3 /g/data/vk83/apps/om3-scripts/data_stream_xml_generation/generate_xml_datm_jra55.py 1900 1900 --flux-mapalgo bilinear</history>
+    <date_generated>2026-10-27 15:12:21</date_generated>
+    <history>Created by rd3339 (RobinVanDijk22) on 2026-10-27, using https://github.com/ACCESS-NRI/om3-scripts/blob/5e8031225107031342099b71de5246edb56bb7ee/data_stream_xml_generation/generate_xml_datm_era5.py: /g/data/vk83/apps/spack/1.1/release/linux-x86_64_v3/python-3.11.15-n3qytoxwswacoldg27xb7gwt576n2juf/bin/python /g/data/vk83/apps/om3-scripts/data_stream_xml_generation/generate_xml_datm_era5.py 2025 2025 --input-base /scratch/ol01/rd3339/access-om3/archive/ERA-5_IAF</history>
   </metadata>
-  <stream_info name="JRA55do.PRSN">
+  <stream_info name="ERA5.RAINC">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
     <readmode>single</readmode>
-    <mapalgo>bilinear</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <mapalgo>consf</mapalgo>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.prsn.1990_1991.nc</file>
+      <file>./INPUT/cp/cp_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>prsn  Faxa_prsn</var>
+      <var>cp  Faxa_rainc</var>
     </datavars>
-    <offset>0</offset>
+    <offset>-1800</offset>
     <tintalgo>linear</tintalgo>
   </stream_info>
-  <stream_info name="JRA55do.PRRN">
+  <stream_info name="ERA5.RAINL">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
     <readmode>single</readmode>
-    <mapalgo>bilinear</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <mapalgo>consf</mapalgo>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.prra.1990_1991.nc</file>
+      <file>./INPUT/lsp/lsp_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>prra  Faxa_prrn</var>
+      <var>lsp  Faxa_rainl</var>
     </datavars>
-    <offset>0</offset>
+    <offset>-1800</offset>
     <tintalgo>linear</tintalgo>
   </stream_info>
-  <stream_info name="JRA55do.LWDN">
+  <stream_info name="ERA5.SNOWC">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
     <readmode>single</readmode>
-    <mapalgo>bilinear</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <mapalgo>consf</mapalgo>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.rlds.1990_1991.nc</file>
+      <file>./INPUT/csf/csf_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>rlds  Faxa_lwdn</var>
+      <var>csf  Faxa_snowc</var>
     </datavars>
-    <offset>0</offset>
+    <offset>-1800</offset>
     <tintalgo>linear</tintalgo>
   </stream_info>
-  <stream_info name="JRA55do.SWDN">
+  <stream_info name="ERA5.SNOWL">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
     <readmode>single</readmode>
-    <mapalgo>bilinear</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <mapalgo>consf</mapalgo>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.rsds.1990_1991.nc</file>
+      <file>./INPUT/lsf/lsf_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>rsds  Faxa_swdn</var>
+      <var>lsf  Faxa_snowl</var>
     </datavars>
-    <offset>-5400</offset>
-    <tintalgo>coszen</tintalgo>
+    <offset>-1800</offset>
+    <tintalgo>linear</tintalgo>
   </stream_info>
-  <stream_info name="JRA55do.Q_10">
+  <stream_info name="ERA5.LWDN">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
+    <readmode>single</readmode>
+    <mapalgo>consf</mapalgo>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
+    <vectors>null</vectors>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
+    <lev_dimname>null</lev_dimname>
+    <datafiles>
+      <file>./INPUT/strd/strd_era5_oper_sfc_20250101-20251231.nc</file>
+    </datafiles>
+    <datavars>
+      <var>strd  Faxa_lwdn</var>
+    </datavars>
+    <offset>-1800</offset>
+    <tintalgo>linear</tintalgo>
+  </stream_info>
+  <stream_info name="ERA5.SWDN">
+    <taxmode>cycle</taxmode>
+    <readmode>single</readmode>
+    <mapalgo>consf</mapalgo>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
+    <vectors>null</vectors>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
+    <lev_dimname>null</lev_dimname>
+    <datafiles>
+      <file>./INPUT/ssrd/ssrd_era5_oper_sfc_20250101-20251231.nc</file>
+    </datafiles>
+    <datavars>
+      <var>ssrd  Faxa_swdn</var>
+    </datavars>
+    <offset>-1800</offset>
+    <tintalgo>linear</tintalgo>
+  </stream_info>
+  <stream_info name="ERA5.SWNET">
+    <taxmode>cycle</taxmode>
+    <readmode>single</readmode>
+    <mapalgo>consf</mapalgo>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
+    <vectors>null</vectors>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
+    <lev_dimname>null</lev_dimname>
+    <datafiles>
+      <file>./INPUT/ssr/ssr_era5_oper_sfc_20250101-20251231.nc</file>
+    </datafiles>
+    <datavars>
+      <var>ssr  Faxa_swnet</var>
+    </datavars>
+    <offset>-1800</offset>
+    <tintalgo>linear</tintalgo>
+  </stream_info>
+  <stream_info name="ERA5.SLP_10">
+    <taxmode>cycle</taxmode>
     <readmode>single</readmode>
     <mapalgo>patch</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.huss.1990_1991.nc</file>
+      <file>./INPUT/msl/msl_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>huss  Sa_shum</var>
+      <var>msl  Sa_pslv</var>
+      <var>msl  Sa_pbot</var>
     </datavars>
     <offset>0</offset>
     <tintalgo>linear</tintalgo>
   </stream_info>
-  <stream_info name="JRA55do.SLP_10">
+  <stream_info name="ERA5.T_10">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
     <readmode>single</readmode>
     <mapalgo>patch</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.psl.1990_1991.nc</file>
+      <file>./INPUT/2t/2t_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>psl  Sa_pslv</var>
+      <var>t2m  Sa_t2m</var>
+      <var>t2m  Sa_tbot</var>
     </datavars>
     <offset>0</offset>
     <tintalgo>linear</tintalgo>
   </stream_info>
-  <stream_info name="JRA55do.T_10">
+  <stream_info name="ERA5.TDEW">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
     <readmode>single</readmode>
     <mapalgo>patch</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.tas.1990_1991.nc</file>
+      <file>./INPUT/2d/2d_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>tas  Sa_tbot</var>
+      <var>d2m  Sa_tdew</var>
     </datavars>
     <offset>0</offset>
     <tintalgo>linear</tintalgo>
   </stream_info>
-  <stream_info name="JRA55do.U_10">
+  <stream_info name="ERA5.U_10">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
     <readmode>single</readmode>
     <mapalgo>patch</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.uas.1990_1991.nc</file>
+      <file>./INPUT/10u/10u_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>uas  Sa_u</var>
+      <var>u10  Sa_u</var>
+      <var>u10  Sa_u10m</var>
     </datavars>
     <offset>0</offset>
     <tintalgo>linear</tintalgo>
   </stream_info>
-  <stream_info name="JRA55do.V_10">
+  <stream_info name="ERA5.V_10">
     <taxmode>cycle</taxmode>
-    <dtlimit>1.0</dtlimit>
     <readmode>single</readmode>
     <mapalgo>patch</mapalgo>
-    <year_first>1900</year_first>
-    <year_last>1900</year_last>
-    <year_align>1900</year_align>
+    <dtlimit>1.e30</dtlimit>
+    <year_first>2025</year_first>
+    <year_last>2025</year_last>
+    <year_align>2025</year_align>
     <vectors>null</vectors>
-    <meshfile>./INPUT/JRA55do-datm-ESMFmesh.nc</meshfile>
+    <meshfile>./INPUT/ERA5-datm-ESMFmesh.nc</meshfile>
     <lev_dimname>null</lev_dimname>
     <datafiles>
-      <file>./INPUT/RYF.vas.1990_1991.nc</file>
+      <file>./INPUT/10v/10v_era5_oper_sfc_20250101-20251231.nc</file>
     </datafiles>
     <datavars>
-      <var>vas  Sa_v</var>
+      <var>v10  Sa_v</var>
+      <var>v10  Sa_v10m</var>
     </datavars>
     <offset>0</offset>
     <tintalgo>linear</tintalgo>

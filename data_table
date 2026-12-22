@@ -2,10 +2,18 @@
 #
 # gridname | fieldname_code           | fieldname_file | file_name                                     | ongrid | factor
 # ----------------------------------------------------------------------------------------------------------------------------
-"OCN"      , "co2_flux_pcair_atm"     , ""             , ""                                            , "none" , 315.165e-06
+"OCN"      , "co2_flux_pcair_atm"     , ""             , ""                                            , "none" , 420.165e-06
 "OCN"      , "o2_flux_pcair_atm"      , ""             , ""                                            , "none" , 0.21
 "OCN"      , "dry_dep_fe_flux_ice_ocn", "SFe"          , "./INPUT/SFe_Hamiltonetal2020_monthly_clim.nc", "none" , -1.0
 "OCN"      , "runoff_no3_flux_ice_ocn", ""             , ""                                            , "none" , 0.1e-4
-"OCN"      , "runoff_det_flux_ice_ocn", ""             , ""                                            , "none" , 0.1e-5
+"OCN"      , "runoff_nh4_flux_ice_ocn", ""             , ""                                            , "none" , 0.0e-4
+"OCN"      , "runoff_sil_flux_ice_ocn", ""             , ""                                            , "none" , 0.0e-4
+"OCN"      , "runoff_sdet_flux_ice_ocn", ""             , ""                                            , "none" , 0.1e-5
+"OCN"      , "runoff_ldoc_flux_ice_ocn", ""             , ""                                            , "none" , 0.1e-5
+"OCN"      , "runoff_ldon_flux_ice_ocn", ""             , ""                                            , "none" , 0.2e-6
+"OCN"      , "runoff_odoc_flux_ice_ocn", ""             , ""                                            , "none" , 0.0e-5
+"OCN"      , "runoff_odon_flux_ice_ocn", ""             , ""                                            , "none" , 0.0e-6
+"OCN"      , "runoff_sdoc_flux_ice_ocn", ""             , ""                                            , "none" , 0.0e-5
+"OCN"      , "runoff_sdon_flux_ice_ocn", ""             , ""                                            , "none" , 0.0e-6
 "OCN"      , "runoff_dic_flux_ice_ocn", ""             , ""                                            , "none" , 1.0e-3  # BLING: 0.96e-3
 "OCN"      , "runoff_alk_flux_ice_ocn", ""             , ""                                            , "none" , 1.2e-3  # BLING: 0.5932e-3

@@ -1,9 +1,10 @@
-# WOMBATlite field table
+# WOMBATfull field table
 # ===============================================
-"namelists","ocean_mod","generic_wombatlite/*global*"
+"namelists","ocean_mod","generic_wombatfull/*global*"
 /
-"namelists","ocean_mod","generic_wombatlite"
-no3_src_file = INPUT/wombatlite_ic.nc
+"namelists","ocean_mod","generic_wombatfull"
+#
+no3_src_file = INPUT/wombatfull_ic.nc
 no3_src_var_name = no3
 no3_src_var_unit = none
 no3_dest_var_name = no3
@@ -12,7 +13,25 @@ no3_src_var_record = 1
 no3_src_var_gridspec = NONE
 no3_valid_min = 0.0
 #
-phy_src_file = INPUT/wombatlite_ic.nc
+nh4_src_file = INPUT/wombatfull_ic.nc
+nh4_src_var_name = nh4
+nh4_src_var_unit = none
+nh4_dest_var_name = nh4
+nh4_dest_var_unit = mol kg-1
+nh4_src_var_record = 1
+nh4_src_var_gridspec = NONE
+nh4_valid_min = 0.0
+#
+sil_src_file = INPUT/wombatfull_ic.nc
+sil_src_var_name = sil
+sil_src_var_unit = none
+sil_dest_var_name = sil
+sil_dest_var_unit = mol kg-1
+sil_src_var_record = 1
+sil_src_var_gridspec = NONE
+sil_valid_min = 0.0
+#
+phy_src_file = INPUT/wombatfull_ic.nc
 phy_src_var_name = phy
 phy_src_var_unit = none
 phy_dest_var_name = phy
@@ -21,97 +40,7 @@ phy_src_var_record = 1
 phy_src_var_gridspec = NONE
 phy_valid_min = 0.0
 #
-phyfe_src_file = INPUT/wombatlite_ic.nc
-phyfe_src_var_name = phyfe
-phyfe_src_var_unit = none
-phyfe_dest_var_name = phyfe
-phyfe_dest_var_unit = mol kg-1
-phyfe_src_var_record = 1
-phyfe_src_var_gridspec = NONE
-phyfe_valid_min = 0.0
-#
-o2_src_file = INPUT/wombatlite_ic.nc
-o2_src_var_name = o2
-o2_src_var_unit = none
-o2_dest_var_name = o2
-o2_dest_var_unit = mol kg-1
-o2_src_var_record = 1
-o2_src_var_gridspec = NONE
-o2_valid_min = 0.0
-#
-zoo_src_file = INPUT/wombatlite_ic.nc
-zoo_src_var_name = zoo
-zoo_src_var_unit = none
-zoo_dest_var_name = zoo
-zoo_dest_var_unit = mol kg-1
-zoo_src_var_record = 1
-zoo_src_var_gridspec = NONE
-zoo_valid_min = 0.0
-#
-zoofe_src_file = INPUT/wombatlite_ic.nc
-zoofe_src_var_name = zoofe
-zoofe_src_var_unit = none
-zoofe_dest_var_name = zoofe
-zoofe_dest_var_unit = mol kg-1
-zoofe_src_var_record = 1
-zoofe_src_var_gridspec = NONE
-zoofe_valid_min = 0.0
-#
-det_src_file = INPUT/wombatlite_ic.nc
-det_src_var_name = det
-det_src_var_unit = none
-det_dest_var_name = det
-det_dest_var_unit = mol kg-1
-det_src_var_record = 1
-det_src_var_gridspec = NONE
-det_valid_min = 0.0
-#
-detfe_src_file = INPUT/wombatlite_ic.nc
-detfe_src_var_name = detfe
-detfe_src_var_unit = none
-detfe_dest_var_name = detfe
-detfe_dest_var_unit = mol kg-1
-detfe_src_var_record = 1
-detfe_src_var_gridspec = NONE
-detfe_valid_min = 0.0
-#
-caco3_src_file = INPUT/wombatlite_ic.nc
-caco3_src_var_name = caco3
-caco3_src_var_unit = none
-caco3_dest_var_name = caco3
-caco3_dest_var_unit = mol kg-1
-caco3_src_var_record = 1
-caco3_src_var_gridspec = NONE
-caco3_valid_min = 0.0
-#
-dic_src_file = INPUT/wombatlite_ic.nc
-dic_src_var_name = dic
-dic_src_var_unit = none
-dic_dest_var_name = dic
-dic_dest_var_unit = mol kg-1
-dic_src_var_record = 1
-dic_src_var_gridspec = NONE
-dic_valid_min = 0.0
-#
-alk_src_file = INPUT/wombatlite_ic.nc
-alk_src_var_name = alk
-alk_src_var_unit = none
-alk_dest_var_name = alk
-alk_dest_var_unit = mol kg-1
-alk_src_var_record = 1
-alk_src_var_gridspec = NONE
-alk_valid_min = 0.0
-#
-fe_src_file = INPUT/wombatlite_ic.nc
-fe_src_var_name = fe
-fe_src_var_unit = none
-fe_dest_var_name = fe
-fe_dest_var_unit = mol kg-1
-fe_src_var_record = 1
-fe_src_var_gridspec = NONE
-fe_valid_min = 0.0
-#
-pchl_src_file = INPUT/wombatlite_ic.nc
+pchl_src_file = INPUT/wombatfull_ic.nc
 pchl_src_var_name = pchl
 pchl_src_var_unit = none
 pchl_dest_var_name = pchl
@@ -120,16 +49,304 @@ pchl_src_var_record = 1
 pchl_src_var_gridspec = NONE
 pchl_valid_min = 0.0
 #
-caco3_sediment_src_file = INPUT/wombatlite_ic.nc
-caco3_sediment_src_var_name = caco3_sediment
-caco3_sediment_src_var_unit = none
-caco3_sediment_dest_var_name = caco3_sediment
-caco3_sediment_dest_var_unit = mol m-2
-caco3_sediment_src_var_record = 1
-caco3_sediment_src_var_gridspec = NONE
-caco3_sediment_valid_min = 0.0
+phyfe_src_file = INPUT/wombatfull_ic.nc
+phyfe_src_var_name = phyfe
+phyfe_src_var_unit = none
+phyfe_dest_var_name = phyfe
+phyfe_dest_var_unit = mol kg-1
+phyfe_src_var_record = 1
+phyfe_src_var_gridspec = NONE
+phyfe_valid_min = 0.0
 #
-det_sediment_src_file = INPUT/wombatlite_ic.nc
+dia_src_file = INPUT/wombatfull_ic.nc
+dia_src_var_name = dia
+dia_src_var_unit = none
+dia_dest_var_name = dia
+dia_dest_var_unit = mol kg-1
+dia_src_var_record = 1
+dia_src_var_gridspec = NONE
+dia_valid_min = 0.0
+#
+dchl_src_file = INPUT/wombatfull_ic.nc
+dchl_src_var_name = dchl
+dchl_src_var_unit = none
+dchl_dest_var_name = dchl
+dchl_dest_var_unit = mol kg-1
+dchl_src_var_record = 1
+dchl_src_var_gridspec = NONE
+dchl_valid_min = 0.0
+#
+diafe_src_file = INPUT/wombatfull_ic.nc
+diafe_src_var_name = diafe
+diafe_src_var_unit = none
+diafe_dest_var_name = diafe
+diafe_dest_var_unit = mol kg-1
+diafe_src_var_record = 1
+diafe_src_var_gridspec = NONE
+diafe_valid_min = 0.0
+#
+diasi_src_file = INPUT/wombatfull_ic.nc
+diasi_src_var_name = diasi
+diasi_src_var_unit = none
+diasi_dest_var_name = diasi
+diasi_dest_var_unit = mol kg-1
+diasi_src_var_record = 1
+diasi_src_var_gridspec = NONE
+diasi_valid_min = 0.0
+#
+o2_src_file = INPUT/wombatfull_ic.nc
+o2_src_var_name = o2
+o2_src_var_unit = none
+o2_dest_var_name = o2
+o2_dest_var_unit = mol kg-1
+o2_src_var_record = 1
+o2_src_var_gridspec = NONE
+o2_valid_min = 0.0
+#
+zoo_src_file = INPUT/wombatfull_ic.nc
+zoo_src_var_name = zoo
+zoo_src_var_unit = none
+zoo_dest_var_name = zoo
+zoo_dest_var_unit = mol kg-1
+zoo_src_var_record = 1
+zoo_src_var_gridspec = NONE
+zoo_valid_min = 0.0
+#
+zoofe_src_file = INPUT/wombatfull_ic.nc
+zoofe_src_var_name = zoofe
+zoofe_src_var_unit = none
+zoofe_dest_var_name = zoofe
+zoofe_dest_var_unit = mol kg-1
+zoofe_src_var_record = 1
+zoofe_src_var_gridspec = NONE
+zoofe_valid_min = 0.0
+#
+mes_src_file = INPUT/wombatfull_ic.nc
+mes_src_var_name = mes
+mes_src_var_unit = none
+mes_dest_var_name = mes
+mes_dest_var_unit = mol kg-1
+mes_src_var_record = 1
+mes_src_var_gridspec = NONE
+mes_valid_min = 0.0
+#
+mesfe_src_file = INPUT/wombatfull_ic.nc
+mesfe_src_var_name = mesfe
+mesfe_src_var_unit = none
+mesfe_dest_var_name = mesfe
+mesfe_dest_var_unit = mol kg-1
+mesfe_src_var_record = 1
+mesfe_src_var_gridspec = NONE
+mesfe_valid_min = 0.0
+#
+sdet_src_file = INPUT/wombatfull_ic.nc
+sdet_src_var_name = sdet
+sdet_src_var_unit = none
+sdet_dest_var_name = sdet
+sdet_dest_var_unit = mol kg-1
+sdet_src_var_record = 1
+sdet_src_var_gridspec = NONE
+sdet_valid_min = 0.0
+#
+sdetfe_src_file = INPUT/wombatfull_ic.nc
+sdetfe_src_var_name = sdetfe
+sdetfe_src_var_unit = none
+sdetfe_dest_var_name = sdetfe
+sdetfe_dest_var_unit = mol kg-1
+sdetfe_src_var_record = 1
+sdetfe_src_var_gridspec = NONE
+sdetfe_valid_min = 0.0
+#
+ldet_src_file = INPUT/wombatfull_ic.nc
+ldet_src_var_name = ldet
+ldet_src_var_unit = none
+ldet_dest_var_name = ldet
+ldet_dest_var_unit = mol kg-1
+ldet_src_var_record = 1
+ldet_src_var_gridspec = NONE
+ldet_valid_min = 0.0
+#
+ldetfe_src_file = INPUT/wombatfull_ic.nc
+ldetfe_src_var_name = ldetfe
+ldetfe_src_var_unit = none
+ldetfe_dest_var_name = ldetfe
+ldetfe_dest_var_unit = mol kg-1
+ldetfe_src_var_record = 1
+ldetfe_src_var_gridspec = NONE
+ldetfe_valid_min = 0.0
+#
+ldetsi_src_file = INPUT/wombatfull_ic.nc
+ldetsi_src_var_name = ldetsi
+ldetsi_src_var_unit = none
+ldetsi_dest_var_name = ldetsi
+ldetsi_dest_var_unit = mol kg-1
+ldetsi_src_var_record = 1
+ldetsi_src_var_gridspec = NONE
+ldetsi_valid_min = 0.0
+#
+ldoc_src_file = INPUT/wombatfull_ic.nc
+ldoc_src_var_name = ldoc
+ldoc_src_var_unit = none
+ldoc_dest_var_name = ldoc
+ldoc_dest_var_unit = mol kg-1
+ldoc_src_var_record = 1
+ldoc_src_var_gridspec = NONE
+ldoc_valid_min = 0.0
+#
+ldon_src_file = INPUT/wombatfull_ic.nc
+ldon_src_var_name = ldon
+ldon_src_var_unit = none
+ldon_dest_var_name = ldon
+ldon_dest_var_unit = mol kg-1
+ldon_src_var_record = 1
+ldon_src_var_gridspec = NONE
+ldon_valid_min = 0.0
+#
+odoc_src_file = INPUT/wombatfull_ic.nc
+odoc_src_var_name = odoc
+odoc_src_var_unit = none
+odoc_dest_var_name = odoc
+odoc_dest_var_unit = mol kg-1
+odoc_src_var_record = 1
+odoc_src_var_gridspec = NONE
+odoc_valid_min = 0.0
+#
+odon_src_file = INPUT/wombatfull_ic.nc
+odon_src_var_name = odon
+odon_src_var_unit = none
+odon_dest_var_name = odon
+odon_dest_var_unit = mol kg-1
+odon_src_var_record = 1
+odon_src_var_gridspec = NONE
+odon_valid_min = 0.0
+#
+sdoc_src_file = INPUT/wombatfull_ic.nc
+sdoc_src_var_name = sdoc
+sdoc_src_var_unit = none
+sdoc_dest_var_name = sdoc
+sdoc_dest_var_unit = mol kg-1
+sdoc_src_var_record = 1
+sdoc_src_var_gridspec = NONE
+sdoc_valid_min = 0.0
+#
+sdon_src_file = INPUT/wombatfull_ic.nc
+sdon_src_var_name = sdon
+sdon_src_var_unit = none
+sdon_dest_var_name = sdon
+sdon_dest_var_unit = mol kg-1
+sdon_src_var_record = 1
+sdon_src_var_gridspec = NONE
+sdon_valid_min = 0.0
+#
+lbac_src_file = INPUT/wombatfull_ic.nc
+lbac_src_var_name = lbac
+lbac_src_var_unit = none
+lbac_dest_var_name = lbac
+lbac_dest_var_unit = mol kg-1
+lbac_src_var_record = 1
+lbac_src_var_gridspec = NONE
+lbac_valid_min = 0.0
+#
+obac_src_file = INPUT/wombatfull_ic.nc
+obac_src_var_name = obac
+obac_src_var_unit = none
+obac_dest_var_name = obac
+obac_dest_var_unit = mol kg-1
+obac_src_var_record = 1
+obac_src_var_gridspec = NONE
+obac_valid_min = 0.0
+#
+sbac_src_file = INPUT/wombatfull_ic.nc
+sbac_src_var_name = sbac
+sbac_src_var_unit = none
+sbac_dest_var_name = sbac
+sbac_dest_var_unit = mol kg-1
+sbac_src_var_record = 1
+sbac_src_var_gridspec = NONE
+sbac_valid_min = 0.0
+#
+aoa_src_file = INPUT/wombatfull_ic.nc
+aoa_src_var_name = aoa
+aoa_src_var_unit = none
+aoa_dest_var_name = aoa
+aoa_dest_var_unit = mol kg-1
+aoa_src_var_record = 1
+aoa_src_var_gridspec = NONE
+aoa_valid_min = 0.0
+#
+caco3_src_file = INPUT/wombatfull_ic.nc
+caco3_src_var_name = caco3
+caco3_src_var_unit = none
+caco3_dest_var_name = caco3
+caco3_dest_var_unit = mol kg-1
+caco3_src_var_record = 1
+caco3_src_var_gridspec = NONE
+caco3_valid_min = 0.0
+#
+dic_src_file = INPUT/wombatfull_ic.nc
+dic_src_var_name = dic
+dic_src_var_unit = none
+dic_dest_var_name = dic
+dic_dest_var_unit = mol kg-1
+dic_src_var_record = 1
+dic_src_var_gridspec = NONE
+dic_valid_min = 0.0
+#
+dicp_src_file = INPUT/wombatfull_ic.nc
+dicp_src_var_name = dicp
+dicp_src_var_unit = none
+dicp_dest_var_name = dicp
+dicp_dest_var_unit = mol kg-1
+dicp_src_var_record = 1
+dicp_src_var_gridspec = NONE
+dicp_valid_min = 0.0
+#
+dicr_src_file = INPUT/wombatfull_ic.nc
+dicr_src_var_name = dicr
+dicr_src_var_unit = none
+dicr_dest_var_name = dicr
+dicr_dest_var_unit = mol kg-1
+dicr_src_var_record = 1
+dicr_src_var_gridspec = NONE
+dicr_valid_min = 0.0
+#
+alk_src_file = INPUT/wombatfull_ic.nc
+alk_src_var_name = alk
+alk_src_var_unit = none
+alk_dest_var_name = alk
+alk_dest_var_unit = mol kg-1
+alk_src_var_record = 1
+alk_src_var_gridspec = NONE
+alk_valid_min = 0.0
+#
+fe_src_file = INPUT/wombatfull_ic.nc
+fe_src_var_name = fe
+fe_src_var_unit = none
+fe_dest_var_name = fe
+fe_dest_var_unit = mol kg-1
+fe_src_var_record = 1
+fe_src_var_gridspec = NONE
+fe_valid_min = 0.0
+#
+safe_src_file = INPUT/wombatfull_ic.nc
+safe_src_var_name = safe
+safe_src_var_unit = none
+safe_dest_var_name = safe
+safe_dest_var_unit = mol kg-1
+safe_src_var_record = 1
+safe_src_var_gridspec = NONE
+safe_valid_min = 0.0
+#
+lafe_src_file = INPUT/wombatfull_ic.nc
+lafe_src_var_name = lafe
+lafe_src_var_unit = none
+lafe_dest_var_name = lafe
+lafe_dest_var_unit = mol kg-1
+lafe_src_var_record = 1
+lafe_src_var_gridspec = NONE
+lafe_valid_min = 0.0
+#
+det_sediment_src_file = INPUT/wombatfull_ic.nc
 det_sediment_src_var_name = det_sediment
 det_sediment_src_var_unit = none
 det_sediment_dest_var_name = det_sediment
@@ -138,7 +355,7 @@ det_sediment_src_var_record = 1
 det_sediment_src_var_gridspec = NONE
 det_sediment_valid_min = 0.0
 #
-detfe_sediment_src_file = INPUT/wombatlite_ic.nc
+detfe_sediment_src_file = INPUT/wombatfull_ic.nc
 detfe_sediment_src_var_name = detfe_sediment
 detfe_sediment_src_var_unit = none
 detfe_sediment_dest_var_name = detfe_sediment
@@ -146,5 +363,23 @@ detfe_sediment_dest_var_unit = mol m-2
 detfe_sediment_src_var_record = 1
 detfe_sediment_src_var_gridspec = NONE
 detfe_sediment_valid_min = 0.0
+#
+detsi_sediment_src_file = INPUT/wombatfull_ic.nc
+detsi_sediment_src_var_name = detsi_sediment
+detsi_sediment_src_var_unit = none
+detsi_sediment_dest_var_name = detsi_sediment
+detsi_sediment_dest_var_unit = mol m-2
+detsi_sediment_src_var_record = 1
+detsi_sediment_src_var_gridspec = NONE
+detsi_sediment_valid_min = 0.0
+#
+caco3_sediment_src_file = INPUT/wombatfull_ic.nc
+caco3_sediment_src_var_name = caco3_sediment
+caco3_sediment_src_var_unit = none
+caco3_sediment_dest_var_name = caco3_sediment
+caco3_sediment_dest_var_unit = mol m-2
+caco3_sediment_src_var_record = 1
+caco3_sediment_src_var_gridspec = NONE
+caco3_sediment_valid_min = 0.0
+#
 /
-

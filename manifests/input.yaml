@@ -1,86 +1,186 @@
 format: yamanifest
 version: 1.0
 ---
-work/INPUT/JRA55do-datm-ESMFmesh.nc:
-  fullpath: /g/data/vk83/configurations/inputs/access-om3/share/meshes/share/2026.01.21/JRA55do-datm-ESMFmesh.nc
+work/INPUT/10u/10u_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/10u/10u_era5_oper_sfc_20250101-20251231.nc
   hashes:
-    binhash: a94de44546b145640eb49467b7b3da1f
-    md5: 0ecb68f878b91b8adc90838e2c413914
+    binhash: 233285a83d063919ca44c5a04cbcc2a7
+    md5: 53369dcee5500838b0792b20ed0d5bb4
+work/INPUT/10u/10u_era5_oper_sfc_20250101-20251231_original.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/10u/10u_era5_oper_sfc_20250101-20251231_original.nc
+  hashes:
+    binhash: 9c857bcd6bf3e8631f055c5cab2d753e
+    md5: 51203a2216539042ab207b81e1dbd4f1
+work/INPUT/10v/10v_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/10v/10v_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: d13baa97f0242608eff8682d7d9e9852
+    md5: d7930f8563a0f61d35afebcee045b6bc
+work/INPUT/10v/10v_era5_oper_sfc_20250101-20251231_original.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/10v/10v_era5_oper_sfc_20250101-20251231_original.nc
+  hashes:
+    binhash: 9e99dc0118aedadecdedda0b26f7212a
+    md5: 2d40a945f37cd04a37faa758b7b6544c
+work/INPUT/2d/2d_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/2d/2d_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: b8b164b961398ca815e1b3dbbe9622a4
+    md5: 9744c70b661e4d8b43f70e6bf634876a
+work/INPUT/2t/2t_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/2t/2t_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: 739f48a020589c7c56935273e6f356ba
+    md5: 1100148eba06eae014944ff6b881986b
+work/INPUT/ERA5-datm-ESMFmesh.nc:
+  fullpath: /g/data/vk83/configurations/inputs/access-om3/share/meshes/share/2026.07.30/ERA5-datm-ESMFmesh.nc
+  hashes:
+    binhash: 324aee5f09105c2da9235775e7ccab44
+    md5: 22cd6e2d70af20ee75a229e054974019
 work/INPUT/JRA55do-drof-ESMFmesh.nc:
   fullpath: /g/data/vk83/configurations/inputs/access-om3/share/meshes/share/2026.01.21/JRA55do-drof-ESMFmesh.nc
   hashes:
     binhash: 780e2ab02c4560e247c96bba2817ccc5
     md5: bf62c4e7786ddfbe56d61b3074d5d16d
-work/INPUT/RYF.friver.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.friver.1990_1991.nc
+work/INPUT/MOM_override:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/MOM_override
   hashes:
-    binhash: 09550ac6d5c2dd55950f188f57473ecd
-    md5: beb16730c02db9a730f69dfdc843b774
-work/INPUT/RYF.huss.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.huss.1990_1991.nc
+    binhash: e149c2d2f33a51de9dae7f8364ba9c19
+    md5: 1cce78bfc20f9ce14002ba3a4cb710ab
+work/INPUT/SFe_Hamiltonetal2020_monthly_clim.README.md:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/SFe_Hamiltonetal2020_monthly_clim.README.md
   hashes:
-    binhash: 405973c78715f0229800515d3c5641d4
-    md5: 1b184b232a31382443e5818bb623a9cb
-work/INPUT/RYF.licalvf.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.licalvf.1990_1991.nc
+    binhash: 96539b188b95e81248c13389237399b3
+    md5: 445820f6282cbb164951fbccc4eebf08
+work/INPUT/SFe_Hamiltonetal2020_monthly_clim.nc:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/SFe_Hamiltonetal2020_monthly_clim.nc
   hashes:
-    binhash: 4215bb026f1651b0a38bb359ffde9812
-    md5: 1d9233a590fb94d052196cdd5245a585
-work/INPUT/RYF.prra.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.prra.1990_1991.nc
+    binhash: e48b12cafe3445d9e6fb19ae2e7e5c80
+    md5: c7068561437a70859effe6775e9904ce
+work/INPUT/chl_globcolour_monthly_clim.README.md:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/chl_globcolour_monthly_clim.README.md
   hashes:
-    binhash: b3d6923936b78a42f3ced485d1dc944a
-    md5: a03d5b51f44fb9fcad5036a0b7d408d0
-work/INPUT/RYF.prsn.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.prsn.1990_1991.nc
+    binhash: 677eb83223533f82012174dc373a16e9
+    md5: 0950ad2e0968aaaffc3708d32083d045
+work/INPUT/chl_globcolour_monthly_clim.nc:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/chl_globcolour_monthly_clim.nc
   hashes:
-    binhash: 2186b8e6f5ac2f055c76feae275fac0d
-    md5: 914dcf6080c0fc9b9d46bf7082a4c0be
-work/INPUT/RYF.psl.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.psl.1990_1991.nc
+    binhash: 6299efdcf3375b9b33ad89bf530dfbff
+    md5: da9e01ced229c0d0d6f23a6d846bf69c
+work/INPUT/cp/cp_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/cp/cp_era5_oper_sfc_20250101-20251231.nc
   hashes:
-    binhash: cf11f0382c3c256c6c70cb5ad23c4a4e
-    md5: 98206e380baf0f229b2983f569f9b0e0
-work/INPUT/RYF.rlds.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.rlds.1990_1991.nc
+    binhash: 666b4e681a084b685548b77b282708bd
+    md5: b833631382110290eb864387957566b4
+work/INPUT/csf/csf_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/csf/csf_era5_oper_sfc_20250101-20251231.nc
   hashes:
-    binhash: 8ef7649e46845d1f50d5c3039a336d10
-    md5: 6e9242d3a02c1ee768337dcab710de39
-work/INPUT/RYF.rsds.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.rsds.1990_1991.nc
-  hashes:
-    binhash: ff58f2282c2ac2989bbae5ce5cb17b15
-    md5: 5f9721311ff7ac4908ca79a9d9cfa5fd
-work/INPUT/RYF.tas.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.tas.1990_1991.nc
-  hashes:
-    binhash: 9448feec5416d22c70668dfed3b96a64
-    md5: 5fdf6d3b0369f1b50138013101c288a6
-work/INPUT/RYF.uas.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.uas.1990_1991.nc
-  hashes:
-    binhash: 91aab3178fd13839f3f5a572c3c9f34f
-    md5: 264a82753021ba094b54cc0cfae4f3ec
-work/INPUT/RYF.vas.1990_1991.nc:
-  fullpath: /g/data/vk83/configurations/inputs/JRA-55/RYF/v1-6/2026.04.15/RYF.vas.1990_1991.nc
-  hashes:
-    binhash: db95d15e2b6d3dc5aba176ffd96bd440
-    md5: bd0ccd8ef7f639ca77b6705f0d6d1fcb
+    binhash: 935b04ee335f36b88421e1c8d01ac415
+    md5: 447d8f6a4a294b16f109c2d848f3e643
 work/INPUT/grid_spec.nc:
   fullpath: /g/data/vk83/configurations/inputs/access-om3/mom/grids/mosaic/share/2024.05.08/grid_spec.nc
   hashes:
     binhash: 6229f4160b5d9b9406b9585d110e7477
     md5: 709268cd891e6f0e827f6de0249f1a3d
+work/INPUT/horizontal_grid.nc:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/horizontal_grid.nc
+  hashes:
+    binhash: 0eb3e59fcd0076d51b35536ad5ba502f
+    md5: df919bb4f79cb929a46dfc143095a635
+work/INPUT/lsf/lsf_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/lsf/lsf_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: b0e8e6817e31367e436aa423eb894d27
+    md5: e3a7a8ae6424fc08ffa66f41cded8379
+work/INPUT/lsp/lsp_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/lsp/lsp_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: 0b1a841d07838da92da5dc2e904f8d24
+    md5: e590379b8d6ef474074da0d746aaa401
+work/INPUT/msl/msl_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/msl/msl_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: cc283a3669a79bee0606909e854e7aa0
+    md5: 3dfaea00d4efcb37e0021c98d9677c04
+work/INPUT/ocean_mosaic.nc:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/ocean_mosaic.nc
+  hashes:
+    binhash: 4d58dfd2860865683db5bad07dfca918
+    md5: e0433f1e9bce2a48be8ee5b41a676a71
 work/INPUT/ocean_vgrid.nc:
   fullpath: /g/data/vk83/configurations/inputs/access-om3/mom/grids/vertical/global.25km/2026.03.16/ocean_vgrid.nc
   hashes:
     binhash: edfce23fc2dba28037ca9f66376c00c1
     md5: 04e88652ff339b09b29ea4adb8fa2229
+work/INPUT/salt_restore.README.md:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/salt_restore.README.md
+  hashes:
+    binhash: d98b4c6b60fe6c5b8fb41b04ad1c7862
+    md5: c4be5102b4261df45f6c3b5f1f48c303
+work/INPUT/salt_restore.nc:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/salt_restore.nc
+  hashes:
+    binhash: 98c8aeaafa033a127e0e851148ad9c8d
+    md5: 4ba1c42e51df3bd8431f020fa1708936
+work/INPUT/single-column-ESMFmesh.README.md:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/single-column-ESMFmesh.README.md
+  hashes:
+    binhash: 18fa53142a8c7e6357fad823392eeb2b
+    md5: e393ae63b9d7d6dc8589a1e45bc9e4e1
+work/INPUT/single-column-ESMFmesh.nc:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/single-column-ESMFmesh.nc
+  hashes:
+    binhash: 7a6ea06986f0b740725caf721904f659
+    md5: 17542bd86588fe1f053705ae47e11eb7
+work/INPUT/ssr/ssr_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/ssr/ssr_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: 03049eab4236f94883b1c6aff1802569
+    md5: 80b37efaba20b6231412e007d3f43c26
+work/INPUT/ssr/ssr_era5_oper_sfc_20250101-20251231_original.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/ssr/ssr_era5_oper_sfc_20250101-20251231_original.nc
+  hashes:
+    binhash: 48331e69da6c6f31f4eedb929db7a594
+    md5: 03f5c77301fda8b4112af5966fe6a035
+work/INPUT/ssrd/ssrd_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/ssrd/ssrd_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: 8409f51885ff80db89a52beb4f55183e
+    md5: 5b985e2307c5570719748f20d6c618ab
+work/INPUT/ssrd/ssrd_era5_oper_sfc_20250101-20251231_original.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/ssrd/ssrd_era5_oper_sfc_20250101-20251231_original.nc
+  hashes:
+    binhash: 8fe0c231253192f1e3b93df5981283ea
+    md5: 24e17732b79b5507095882e36abb43bb
+work/INPUT/strd/strd_era5_oper_sfc_20250101-20251231.nc:
+  fullpath: /scratch/zn44/pjb581/ERA-5_IAF/strd/strd_era5_oper_sfc_20250101-20251231.nc
+  hashes:
+    binhash: e7c1c348a99ce6f839045ba70ac2162c
+    md5: 5ceee4d149a8ca3a434e448f5eaf990f
+work/INPUT/temp_restore.README.md:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/temp_restore.README.md
+  hashes:
+    binhash: f34e15443486d8fc2290284d38b66528
+    md5: c82c3b8953ee3f79ec035897fede49c4
+work/INPUT/temp_restore.nc:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/temp_restore.nc
+  hashes:
+    binhash: a25a681c1f2fa9763d5ba4943c4370d9
+    md5: 4361f42e9147a79dd5ab0936389f68be
+work/INPUT/topog.nc:
+  fullpath: /g/data/p93/pjb581/experiments/om3_mom6_1D-Denman/domains/PS1/topog.nc
+  hashes:
+    binhash: 9d663c996474f776548663db4bf5bac4
+    md5: 3ffc2029264f967c87e7728f269081b1
 work/INPUT/woa23_ts_01_mom.nc:
   fullpath: /g/data/vk83/configurations/inputs/access-om3/mom/initial_conditions/global.25km/2025.10.24/woa23_ts_01_mom.nc
   hashes:
     binhash: a56e68e159c8007dd75cfa3d2d22cb6c
     md5: bd9559e8a3dbefa16080d0340b26be12
+work/INPUT/wombatfull_ic.nc:
+  fullpath: /g/data/p93/pjb581/experiments/inputs/access-om3/wombatfull_ic.nc
+  hashes:
+    binhash: eaceba38e776129f0c1600eca9c4b190
+    md5: 16744a7f50432f12d591a65df541e163
 work/INPUT/wombatlite_ic.nc:
   fullpath: /g/data/vk83/configurations/inputs/access-om3/wombat/initial_conditions/share/2026.05.07/wombatlite_ic.nc
   hashes:

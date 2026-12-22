@@ -1,0 +1,74 @@
+ (t_initf) Read in prof_inparm namelist from: drv_in
+ (t_initf) Using profile_disable=          F
+ (t_initf)       profile_timer=                      4
+ (t_initf)       profile_depth_limit=                4
+ (t_initf)       profile_detail_limit=               2
+ (t_initf)       profile_barrier=          F
+ (t_initf)       profile_outpe_num=                  1
+ (t_initf)       profile_outpe_stride=               0
+ (t_initf)       profile_single_file=      F
+ (t_initf)       profile_global_stats=     T
+ (t_initf)       profile_ovhd_measurement= F
+ (t_initf)       profile_add_detail=       F
+ (t_initf)       profile_papi_enable=      F
+
+WARNING: MOM_file_parser : TOPO_CONFIG over-ridden.  Line: 'TOPO_CONFIG = "file"' in file MOM_override.
+
+
+WARNING: Open_file is appending .nc to the filename ./ocean_geometry
+
+
+WARNING: MEKE_init: Initializing MEKE with a local equilibrium balance.
+
+
+WARNING: set_diffusivity_init: SIMPLE_TKE_TO_KD can not be used reliably with USE_REGRIDDING.
+
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+libpthread-2.28.s  0000146ACBCAB990  Unknown               Unknown  Unknown
+libuct.so.0.0.0    0000146AC6FCB276  Unknown               Unknown  Unknown
+libucp.so.0.0.0    0000146AC72363CA  ucp_worker_progre     Unknown  Unknown
+libucc_tl_ucp.so.  0000146A90A4FC43  ucc_tl_ucp_bcast_     Unknown  Unknown
+libucc.so.1.0.0    0000146AC856F6EB  Unknown               Unknown  Unknown
+libucc.so.1.0.0    0000146AC8563A3E  ucc_context_progr     Unknown  Unknown
+libmpi.so.40.30.7  0000146ACCDA06A7  mca_coll_ucc_prog     Unknown  Unknown
+libopen-pal.so.40  0000146AC76BE923  opal_progress         Unknown  Unknown
+libmpi.so.40.30.7  0000146ACCD9A3DE  mca_coll_ucc_bcas     Unknown  Unknown
+libmpi.so.40.30.7  0000146ACCE03C66  MPI_Bcast             Unknown  Unknown
+libesmf.so         0000146ACFBB3A95  Unknown               Unknown  Unknown
+libesmf.so         0000146ACF8D9D7B  Unknown               Unknown  Unknown
+libesmf.so         0000146ACFBF6F8F  Unknown               Unknown  Unknown
+libesmf.so         0000146ACFBF86F7  Unknown               Unknown  Unknown
+libesmf.so         0000146AD00989B0  esmf_infosyncgrid         215  ESMF_InfoSync.F90
+libesmf.so         0000146ACFD83D28  esmf_attributeupd       47574  ESMF_Attribute.F90
+libesmf.so         0000146AD038BA89  consistentcompone        2888  NUOPC_Driver.F90
+libesmf.so         0000146AD038B6D8  loopmodelcompsatt        2849  NUOPC_Driver.F90
+libesmf.so         0000146AD0383238  initializeipdv02p        1984  NUOPC_Driver.F90
+libesmf.so         0000146ACF83933C  Unknown               Unknown  Unknown
+libesmf.so         0000146ACF838D89  Unknown               Unknown  Unknown
+libesmf.so         0000146ACFBA7359  Unknown               Unknown  Unknown
+libesmf.so         0000146ACFB93178  Unknown               Unknown  Unknown
+libesmf.so         0000146ACF8399E6  Unknown               Unknown  Unknown
+libesmf.so         0000146ACFD8FE68  esmf_compexecute         1274  ESMF_Comp.F90
+libesmf.so         0000146ACFFFEBB4  esmf_gridcompinit        1449  ESMF_GridComp.F90
+libesmf.so         0000146AD038AFA7  loopmodelcompss          2793  NUOPC_Driver.F90
+libesmf.so         0000146AD0382D42  initializeipdv02p        1958  NUOPC_Driver.F90
+libesmf.so         0000146AD03738A1  initializegeneric         505  NUOPC_Driver.F90
+libesmf.so         0000146ACF83933C  Unknown               Unknown  Unknown
+libesmf.so         0000146ACF838D89  Unknown               Unknown  Unknown
+libesmf.so         0000146ACFBA7359  Unknown               Unknown  Unknown
+libesmf.so         0000146ACFB93178  Unknown               Unknown  Unknown
+libesmf.so         0000146ACF8399E6  Unknown               Unknown  Unknown
+libesmf.so         0000146ACFD8FE68  esmf_compexecute         1274  ESMF_Comp.F90
+libesmf.so         0000146ACFFFEBB4  esmf_gridcompinit        1449  ESMF_GridComp.F90
+access-om3-MOM6    000000000042531B  esmapp                    128  esmApp.F90
+access-om3-MOM6    0000000000424D1D  Unknown               Unknown  Unknown
+libc-2.28.so       0000146ACB8E65C5  __libc_start_main     Unknown  Unknown
+access-om3-MOM6    0000000000424C3E  Unknown               Unknown  Unknown
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node gadi-cpu-spr-0179 exited on signal 9 (Killed).
+--------------------------------------------------------------------------
